@@ -25,6 +25,8 @@ sys.path.insert(0, str(APP_DIR))
 from effects import EFFECT_CATALOG, EffectConfig, compute_effect_color, is_animated
 from hp_rgb import HpRgbBackend
 from keyboard_layout import (
+import utils.transport
+import utils.session
     CANVAS_H,
     CANVAS_W,
     KEYS,
